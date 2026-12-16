@@ -6,66 +6,34 @@ BioDendrite is an open-source Skill designed for researchers who use AI to discu
 
 ## Why BioDendrite?
 
-- **Daily:** Preserves accessible original discussions, including experimental details, corrections and uncertainty, in date-based Markdown files.
-- **Essence:** Organizes scientific knowledge into topics and consolidates equivalent information without discarding meaningful differences. Each note links to its original source.
-- **Core Memory:** Provides a concise overview of the project, its progress and open questions.
-- **Selective retrieval:** Searches relevant knowledge first and returns to the original discussion when specific details are needed.
-
-Unlike a single conversation summary, BioDendrite keeps original records separate from curated knowledge.
+- **Research continuity:** Recover relevant project knowledge in new conversations for more personalized scientific discussions.
+- **Efficient retrieval:** Search Essence, a structured and conservatively deduplicated knowledge base, to reduce repeated context and token use.
+- **Scientific traceability:** Preserve original discussions, hypotheses, experimental details and corrections in Daily to support research reasoning and manuscript writing.
+- **Local data ownership:** Keep each project's memory in local files under your control.
 
 ## Workflow
 
-```mermaid
-flowchart TD
-    A["Research discussions<br/>Codex sessions or imported transcripts"] --> D["DAILY<br/>Original discussions and source records"]
-    D --> C["Scientific curation<br/>Consolidate equivalent information"]
-    C --> E["ESSENCE<br/>Hypotheses, evidence, methods and decisions"]
-    E --> M["CORE MEMORY<br/>Project overview and open questions"]
-    Q["New research session"] --> R["SELECTIVE RETRIEVAL<br/>Relevant knowledge and project context"]
-    M --> R
-    E --> R
-    R --> G{"Need original details?"}
-    G -->|Yes| T["SOURCE TRACE<br/>Read relevant Daily records"]
-    D -.-> T
-    T --> X["Context-aware research discussion"]
-    G -->|No| X
-    X -.->|Continue research| A
-    classDef input fill:#E8EEF7,stroke:#61799B,color:#182E4D,stroke-width:1.5px
-    classDef daily fill:#FFF1D6,stroke:#BD8527,color:#52350C,stroke-width:2px
-    classDef curation fill:#F0F3F6,stroke:#8392A2,color:#26384A
-    classDef essence fill:#DDF3E9,stroke:#27876C,color:#104F3F,stroke-width:2px
-    classDef memory fill:#E8E7FA,stroke:#7772B6,color:#302B67,stroke-width:2px
-    classDef retrieval fill:#DCEEF8,stroke:#337BA5,color:#153F5A,stroke-width:2px
-    classDef decision fill:#F7F1E8,stroke:#9C7D55,color:#503D25
-    classDef trace fill:#FBE5D9,stroke:#B66C44,color:#62381F,stroke-width:1.5px
-    classDef output fill:#174D50,stroke:#174D50,color:#FFFFFF,stroke-width:2px
-    class A,Q input
-    class D daily
-    class C curation
-    class E essence
-    class M memory
-    class R retrieval
-    class G decision
-    class T trace
-    class X output
-```
+![BioDendrite workflow: accumulate local research memory across days, retrieve relevant Essence knowledge, revisit Daily records for details, and search for new evidence when needed.](assets/workflow.png)
 
-Multiple conversations from the same project and day are archived in the same Daily file while retaining their separate sources. Different projects have separate memory stores.
+*Scheduled archiving requires configuration and authorized source access. Literature search depends on the tools available in your Codex session.*
 
 ## Installation
 
-**Requirements:** Codex with local file access, Python 3.9 or later and IANA timezone data.
+**Requirements:** Codex with local file access, Python 3.9 or later and IANA timezone data. No third-party Python packages are required.
 
-Download or clone this repository, open its folder in Codex and ask:
+### Option 1: Install with Codex (no coding required)
 
-> Install BioDendrite as a user-level Skill from this repository. Do not overwrite an existing installation without asking me.
+Open Codex and send this message:
 
-Start a new Codex session after installation and invoke `$biodendrite`.
+```text
+Install BioDendrite from https://github.com/PeiyaoShen0401/BioDendrite-Core as a Skill.
+```
 
-<details>
-<summary>Manual installation (macOS / Linux)</summary>
+Allow the repository download and local installation if requested. If Codex cannot access the repository, download the ZIP below, extract it, and ask Codex to install the Skill from that folder.
 
-Run from the downloaded repository folder:
+### Option 2: Download and install manually
+
+[Download the complete Skill (ZIP)](https://github.com/PeiyaoShen0401/BioDendrite-Core/archive/refs/heads/main.zip) or clone this repository. For macOS and Linux, extract the ZIP if needed, open a terminal in the repository folder, and run:
 
 ```bash
 DEST="$HOME/.agents/skills/biodendrite"
@@ -77,7 +45,9 @@ else
 fi
 ```
 
-</details>
+For developers, the [Python implementation](scripts/biodendrite.py) can also be used from the command line. Run `python3 scripts/biodendrite.py --help` from the repository folder. Install the complete Skill bundle for agent-assisted research workflows.
+
+After either installation, open your research project in a new Codex session and enter `$biodendrite`.
 
 ## How to use
 
