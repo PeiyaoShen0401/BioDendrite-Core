@@ -2,6 +2,10 @@
 
 **Long-term research memory for Codex.**
 
+**Early Preview (v0.1.0)**
+
+BioDendrite Core is under active development. Feedback and contributions from the research community are welcome.
+
 BioDendrite is an open-source Skill designed for researchers who use AI to discuss scientific questions, plan experiments, interpret results and develop hypotheses over time. It preserves research discussions locally and helps Codex recover relevant knowledge when you start a new conversation.
 
 ## Why BioDendrite?
@@ -19,7 +23,7 @@ BioDendrite is an open-source Skill designed for researchers who use AI to discu
 
 ## Installation
 
-**Requirements:** Codex with local file access, Python 3.9 or later and IANA timezone data. No third-party Python packages are required.
+**Requirements:** Codex with local file access, Python 3.9 or later and IANA timezone data. Python 3.11 and 3.12 are recommended. No third-party Python packages are required.
 
 ### Option 1: Install with Codex (no coding required)
 

@@ -10,4 +10,4 @@
 - Local regression tests and synthetic archive example.
 - User documentation and a proposed native-automation workflow.
 
-Platform-specific transcript capture, unattended scheduling, and BioDendrite Bridge are not certified by the local regression suite.
+Platform-specific transcript capture and unattended scheduling are not certified by the local regression suite.

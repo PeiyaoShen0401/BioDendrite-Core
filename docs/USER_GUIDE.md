@@ -1,6 +1,6 @@
 # BioDendrite Core — User Guide
 
-[简体中文](USER_GUIDE.zh-CN.md) · [README](../README.md)
+[README](../README.md)
 
 ## 1. Start here
 
@@ -76,6 +76,6 @@ Successful `verify` demonstrates local consistency, not external transcript comp
 | A search misses a known result | Search synonyms, symbols and relevant languages; broaden to Daily or inspect more results. |
 | Two sessions attempt writes simultaneously | Respect the writer lock; retry when the other writer completes. Do not clear an active lock. |
 | Integrity check fails | Stop modifying the store and investigate the missing or damaged file; restore from a verified backup if needed. |
-| ChatGPT cannot see the local project | Use export/import today. BioDendrite Bridge remains a planned integration. |
+| ChatGPT cannot see the local project | Use an authorized transcript export and import it into the project store. |
 
 Do not publish your project's memory, raw transcript exports, or other confidential research files.

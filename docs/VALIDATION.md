@@ -29,4 +29,4 @@ A separate run of the included synthetic archive example created 2 messages; an 
 
 ## Scope of verification
 
-These are local storage-engine tests, not verification of every possible external conversation reader or model-curation outcome. GitHub-hosted CI, complete native transcript capture, unattended scheduling and the planned Bridge integration require separate validation. The original source, local project memory and installed Skill were not modified as part of this release packaging.
+These are local storage-engine tests, not verification of every possible external conversation reader or model-curation outcome. GitHub-hosted CI, complete native transcript capture and unattended scheduling require separate validation. The original source, local project memory and installed Skill were not modified as part of this release packaging.

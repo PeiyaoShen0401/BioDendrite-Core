@@ -9,6 +9,6 @@ Thanks for helping improve high-fidelity research memory.
 - Run `python3 scripts/test_biodendrite.py` from the repository root and add regression tests for new behavior.
 - Separate local engine results from host-specific transcript access and unattended automation results.
 
-GitHub Actions is configured to run the regression suite on Linux and macOS with Python 3.9 and 3.12. This workflow is provided for future runs on GitHub; its hosted results must be checked after publishing.
+GitHub Actions runs the regression suite on Linux and macOS with Python 3.11 and 3.12. The core retains Python 3.9 compatibility. Check the hosted results before publishing.
 
 Report security problems without exposing sensitive data in a public issue. If there is no private disclosure channel configured, ask the repository maintainer for one first.
