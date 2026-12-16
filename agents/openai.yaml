@@ -1,0 +1,4 @@
+interface:
+  display_name: "BioDendrite"
+  short_description: "High-fidelity, project-scoped research memory"
+  default_prompt: "Use $biodendrite to initialize or restore research memory in this project."

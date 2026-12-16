@@ -1,0 +1,25 @@
+{
+  "source_kind": "import",
+  "source_id": "synthetic-example",
+  "day": "2026-01-15",
+  "coverage": "partial",
+  "coverage_note": "Synthetic example containing only two illustrative messages; not a real transcript or dataset.",
+  "messages": [
+    {
+      "id": "example-1",
+      "role": "user",
+      "timestamp": "2026-01-15T10:00:00+00:00",
+      "source_position": 0,
+      "text": "In a hypothetical research project, what evidence would distinguish two competing explanations for an observation?",
+      "attachments": []
+    },
+    {
+      "id": "example-2",
+      "role": "assistant",
+      "timestamp": "2026-01-15T10:01:00+00:00",
+      "source_position": 1,
+      "text": "Treat the explanations as hypotheses. Document the relevant controls, limitations and observations separately. No experimental result is established in this synthetic example.",
+      "attachments": []
+    }
+  ]
+}

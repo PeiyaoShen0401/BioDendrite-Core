@@ -1,0 +1,16 @@
+# Private researcher data: never commit project memory or transcript exports.
+.biodendrite/
+inbox/
+private/
+exports/
+# Local runtime artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
